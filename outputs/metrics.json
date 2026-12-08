@@ -1,0 +1,16 @@
+{
+  "RMSE": 0.9871850609779358,
+  "MAE": 0.7946370244026184,
+  "R2": 0.6461471319198608,
+  "dataset": "apple1",
+  "input_shape": [
+    1,
+    1037
+  ],
+  "train": 243,
+  "validation": 61,
+  "test": 77,
+  "encoder_epoch": 70,
+  "linear_epoch": 245,
+  "seed": 42
+}
